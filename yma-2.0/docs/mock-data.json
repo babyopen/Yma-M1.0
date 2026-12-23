@@ -1,0 +1,111 @@
+{
+  "users": [
+    {
+      "id": "usr_001",
+      "nickname": "张三",
+      "avatar_url": null,
+      "auth_provider": "phone",
+      "role": "manager",
+      "store_id": "store_001",
+      "created_at": "2026-12-23T08:00:00+08:00",
+      "deleted_at": null
+    }
+  ],
+  "recipes": [
+    {
+      "id": "rcp_001",
+      "title": "满杯红柚",
+      "category": "果茶",
+      "cover_image_url": null,
+      "visibility": "public",
+      "steps_json": [
+        { "step": 1, "text": "杯底压入红柚果肉与香水柠檬片", "tip": "轻压出汁避免发苦" },
+        { "step": 2, "text": "加入四季春茶汤、糖浆与冰块摇匀", "tip": "摇壶 10–12 下" }
+      ],
+      "ratios_json": [
+        { "ingredient_id": "ing_001", "name": "四季春茶汤", "amount_medium": "200ml", "amount_large": "280ml" },
+        { "ingredient_id": "ing_004", "name": "果糖糖浆", "amount_medium": "20ml", "amount_large": "30ml" }
+      ],
+      "updated_at": "2026-12-23T08:00:00+08:00"
+    },
+    {
+      "id": "rcp_002",
+      "title": "黑糖珍珠鲜奶",
+      "category": "奶茶",
+      "cover_image_url": null,
+      "visibility": "private",
+      "steps_json": [
+        { "step": 1, "text": "黑糖珍珠沿杯壁挂壁", "tip": "珍珠出锅保温 4 小时内使用" },
+        { "step": 2, "text": "加入冰块与全脂鲜奶", "tip": "冷藏鲜奶开封后 48 小时内用完" }
+      ],
+      "ratios_json": [
+        { "ingredient_id": "ing_002", "name": "黑糖珍珠", "amount_medium": "80g", "amount_large": "100g" },
+        { "ingredient_id": "ing_003", "name": "全脂鲜奶", "amount_medium": "220ml", "amount_large": "300ml" }
+      ],
+      "updated_at": "2026-12-23T08:00:00+08:00"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "ing_001",
+      "name": "四季春茶汤",
+      "sku_code": "SKU-TEA-001",
+      "unit": "ml",
+      "stock_qty": 3200,
+      "safe_stock_qty": 1000,
+      "shelf_life_open_hours": 4,
+      "storage_temp": "常温"
+    },
+    {
+      "id": "ing_002",
+      "name": "黑糖珍珠",
+      "sku_code": "SKU-TOP-002",
+      "unit": "g",
+      "stock_qty": 450,
+      "safe_stock_qty": 600,
+      "shelf_life_open_hours": 4,
+      "storage_temp": "常温"
+    },
+    {
+      "id": "ing_003",
+      "name": "全脂鲜奶",
+      "sku_code": "SKU-MLK-003",
+      "unit": "瓶",
+      "stock_qty": 12,
+      "safe_stock_qty": 6,
+      "shelf_life_open_hours": 48,
+      "storage_temp": "冷藏"
+    }
+  ],
+  "inventory_batches": [
+    {
+      "id": "bat_001",
+      "ingredient_id": "ing_001",
+      "batch_no": "BATCH-20261223-001",
+      "opened_at": "2026-12-23T08:30:00+08:00",
+      "expires_at": "2026-12-23T12:30:00+08:00",
+      "status": "active",
+      "operator_id": "usr_001"
+    }
+  ],
+  "printers": [
+    {
+      "id": "prt_001",
+      "store_id": "store_001",
+      "name": "吧台效期机",
+      "sn": "920500001",
+      "is_default": true
+    }
+  ],
+  "print_logs": [
+    {
+      "id": "log_001",
+      "batch_id": "bat_001",
+      "printer_sn": "920500001",
+      "copies": 2,
+      "status": "success",
+      "error_msg": null,
+      "created_at": "2026-12-23T08:30:05+08:00"
+    }
+  ]
+}
